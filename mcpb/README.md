@@ -4,18 +4,18 @@ NVIDIA Triton Inference Server control plane -- model repository manipulation, V
 
 ## Usage
 
-Add to \claude_desktop_config.json\:
-\\\json
+Add to `claude_desktop_config.json`:
+```json
 {
   "mcpServers": {
     "triton-mcp": {
       "command": "uv",
-      "args": ["run", "--directory", "\D:\Dev\repos", "python", "-m", "triton_mcp"],
-      "env": { "PYTHONPATH": "\D:\Dev\repos/src" }
+      "args": ["run", "--directory", "${__dirname}", "python", "-m", "triton_mcp"],
+      "env": { "PYTHONPATH": "${__dirname}/src" }
     }
   }
 }
-\\\
+```
 
 ## Tools
 
